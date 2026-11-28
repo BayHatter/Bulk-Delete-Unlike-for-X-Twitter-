@@ -49,7 +49,7 @@ Get X Bulk Tool from your browser's official extension store:
 
 ## Screenshots
 
-![Bulk Delete Unlike For X Twitter Screenshot](https://raw.githubusercontent.com/BayHatter/Bulk-Delete-Unlike-for-X-Twitter-/main/Screenshot_1.png)
+![Bulk Delete Unlike Screenshot](https://raw.githubusercontent.com/BayHatter/Bulk-Delete-Unlike-for-X-Twitter/main/Screenshot_1.png)
 ![Bulk Delete Unlike For X Twitter Screenshot](https://raw.githubusercontent.com/BayHatter/Bulk-Delete-Unlike-for-X-Twitter-/main/Screenshot_2.png)
 ![Bulk Delete Unlike For X Twitter Screenshot](https://raw.githubusercontent.com/BayHatter/Bulk-Delete-Unlike-for-X-Twitter-/main/Screenshot_3.png)
 ![Bulk Delete Unlike For X Twitter Screenshot](https://raw.githubusercontent.com/BayHatter/Bulk-Delete-Unlike-for-X-Twitter-/main/Screenshot_4.png)
